@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: docling
-  version: "2.155.0"
+  version: "2.156.0"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/d/docling-slim/docling_slim-${{ version }}.tar.gz
-  sha256: ebcb7753600e7ac8746c48ba4f4590dd46ed51281570fac8a278f945928eaa66
+  sha256: cc36ee00106c25654d3aec2b92bf7fc873e5ef937f6ab458b9951416f052a763
 
 build:
   number: 0
