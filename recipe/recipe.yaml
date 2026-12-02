@@ -13,7 +13,7 @@ source:
   sha256: ebcb7753600e7ac8746c48ba4f4590dd46ed51281570fac8a278f945928eaa66
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - package:
@@ -63,7 +63,7 @@ outputs:
         - python >=${{ python_min }}
         - ${{ pin_subpackage("docling-slim", exact=True) }}
         - docling-ibm-models >=4.0.2,<5
-        - docling-parse >=7.22.2,<8.0.0
+        - docling-parse >=7.28.0,<8.0.0
         - pypdfium2 >=4.30.0,!=4.30.1,<6.0.0
         - huggingface_hub >=0.23,<2
         - rtree >=1.3.0,<2.0.0
