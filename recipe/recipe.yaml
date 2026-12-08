@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: docling
-  version: "2.156.0"
+  version: "2.157.0"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,16 +10,16 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/d/docling-slim/docling_slim-${{ version }}.tar.gz
-  sha256: cc36ee00106c25654d3aec2b92bf7fc873e5ef937f6ab458b9951416f052a763
+  sha256: 2105d558f7f909fbf02d51fc6ff1d536fdce5fe75f29661156ba93256497dc63
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
       name: ${{ name }}-slim
     build:
-      number: 1
+      number: 0
       noarch: python
       script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
       python:
@@ -54,7 +54,7 @@ outputs:
   - package:
       name: ${{ name }}
     build:
-      number: 1
+      number: 0
       noarch: python
     requirements:
       host:
